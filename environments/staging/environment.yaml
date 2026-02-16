@@ -43,6 +43,6 @@ app:
   #    logGroup: myLogGroup
   #    region: us-east-1
   version: ""
-# probes
+# probe
 # dynamic scaling
 # scaling to 0
